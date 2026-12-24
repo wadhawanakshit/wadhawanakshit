@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.png" width="100%" alt="Akshit Wadhawan">
+</p>
 <div align="center">
 
 # Hi, I'm Akshit Wadhawan 👋
