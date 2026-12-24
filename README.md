@@ -91,7 +91,7 @@ An AI-powered assistive application using YOLO and OpenCV to detect objects, est
 ## 📫 Connect With Me
 
 - **GitHub:** [wadhawanakshit](https://github.com/wadhawanakshit)
-- **LinkedIn:** [Add your LinkedIn URL]
+- **Email:** wadhawanakshit@gmail.com
 
 ---
 
