@@ -1,47 +1,74 @@
 
-# Hey, I'm Akshit Wadhawan 👋
+<div align="center">
+
+# Hi, I'm Akshit Wadhawan 👋
 
 ### AI & Data Science Graduate | Machine Learning | Data Analytics
 
-I enjoy building practical, data-driven solutions that solve real-world problems.
+Building practical solutions using data, machine learning and technology.
 
-## What I Work With
+[GitHub](https://github.com/wadhawanakshit) 
 
-- Python and SQL
-- Machine Learning and Predictive Analytics
-- Data Analysis and Visualization
-- AI-powered Applications
-- Model Deployment and Automation
+</div>
 
-## Tech Stack
+---
 
-**Languages:** Python, SQL
+## 👨‍💻 About Me
 
-**Data Analysis:** Pandas, NumPy, Excel
+I'm an AI & Data Science graduate interested in building practical, data-driven applications.
 
-**Machine Learning:** Scikit-learn, TensorFlow, YOLO
+- Interested in Machine Learning and Predictive Analytics.
+- Working with Python, SQL and data visualization.
+- Exploring AI applications and automation.
+- Enjoy turning real-world problems into technical solutions.
 
-**Visualization:** Power BI, Matplotlib, Seaborn, Plotly
+## 🛠️ Technical Skills
 
-**Tools:** Git, GitHub, Streamlit, Google Colab
+**Languages**
+- Python | SQL
 
-## Featured Projects
+**Data Science & Machine Learning**
+- Pandas | NumPy | Scikit-learn | TensorFlow
 
-### CHURNIQ
+**Computer Vision**
+- OpenCV | YOLO
+
+**Visualization**
+- Power BI | Matplotlib | Seaborn | Plotly
+
+**Tools**
+- Git | GitHub | Streamlit | Google Colab
+
+## 🚀 Featured Projects
+
+### 1. CHURNIQ
 Customer Churn Prediction and Retention Intelligence.
 
-[View Project](https://github.com/wadhawanakshit/CHURNIQ)
+- Predictive machine learning models.
+- Customer risk segmentation.
+- Model explainability and interactive dashboard.
 
-### Retail Data Pipeline
-Data cleaning, processing and retail analytics.
+[View Repository](https://github.com/wadhawanakshit/CHURNIQ)
 
-[View Project](https://github.com/wadhawanakshit/retail-data-pipeline)
+### 2. Retail Data Pipeline
+Data processing and retail analytics project.
 
-### MNIST Neural Network
+[View Repository](https://github.com/wadhawanakshit/retail-data-pipeline)
+
+### 3. MNIST Neural Network
 Neural network implementation using NumPy.
 
-[View Project](https://github.com/wadhawanakshit/numpy-mnist-neural-network)
+[View Repository](https://github.com/wadhawanakshit/numpy-mnist-neural-network)
 
-## Connect With Me
+## 📫 Connect With Me
 
-- GitHub: https://github.com/wadhawanakshit
+- GitHub: [wadhawanakshit](https://github.com/wadhawanakshit)
+- LinkedIn: [Add your LinkedIn URL]
+
+---
+
+<div align="center">
+
+*Always learning. Always building.*
+
+</div>
