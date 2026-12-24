@@ -89,17 +89,7 @@ An AI-powered assistive application using YOLO and OpenCV to detect objects, est
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=wadhawanakshit&show_icons=true&theme=github_dark&hide_border=true" height="160">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wadhawanakshit&layout=compact&theme=github_dark&hide_border=true" height="160">
-
-</div>
-
----
 
 ## 📫 Connect With Me
 
