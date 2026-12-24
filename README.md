@@ -1,11 +1,4 @@
 
-![Akshit Wadhawan - AI & Data Science](./banner.png)
-
----
-
-<div align="center">
-
-<img src="./banner.png" width="100%" alt="Akshit Wadhawan - AI and Data Science">
 
 # Hi, I'm Akshit Wadhawan 👋
 
